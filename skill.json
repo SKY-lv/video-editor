@@ -1,0 +1,10 @@
+{
+  "name": "video-editor",
+  "version": "1.0.0",
+  "description": "Video Editor Agent - Auto editing, subtitles, voiceover",
+  "author": "SKY-lv",
+  "license": "MIT",
+  "keywords": ["video", "editing", "subtitles", "ffmpeg", "ai-agent", "openclaw"],
+  "repository": "https://github.com/SKY-lv/video-editor",
+  "main": "SKILL.md"
+}
